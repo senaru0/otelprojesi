@@ -1,0 +1,2 @@
+# otelprojesi
+Python ödevi.
