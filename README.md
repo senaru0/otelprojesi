@@ -1,3 +1,3 @@
 # otelprojesi
-Python ödevi.
-evet bu kaydediliyor mu ?
+Python ödevimiz için Mini Otel Rezervasyon Sistemi. Sena, Melis ve Elif.
+
